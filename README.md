@@ -9,7 +9,7 @@
 A `.db` file landed on your computer: an app export, a backup, something a colleague sent. Opening it normally means installing a heavy database tool. You don't need one: this **sqlite viewer** shows what's inside the SQLite file, right in your browser.
 
 <p align="center">
-  <img src=".db-file-viewer" alt=".db file viewer">
+  <img src=".db-file-viewer.png" alt=".db file viewer">
 </p>
 
 
